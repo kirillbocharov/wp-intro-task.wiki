@@ -39,7 +39,7 @@ New template should be created _within child theme_. **No modifications to paren
 Currently we're using [Advanced Custom Fields](https://www.advancedcustomfields.com/) plugin, so it would make sense to use it for creating UI for that layout. As there are no repeater field (it is distributed as a separate paid plugin), you could create just 3 (let's stick with 3 types of rooms as done in hardcoded page now) sets of fields. It's better to use ACF's tab functionality to separate logically independent elements from each other.
 
 ## TASK: WPINTRO-5
-We're not happy with our current [Booking system](http://wpintro.itr/book-a-reservation/), so we want you to create a new one. This plugin shouldn't affect in any way the page mentioned in WPINTRO-3.
+We're not happy with our current [Booking system](http://wpintro.itr/book-a-reservation/), so we want you to create a new one. This plugin shouldn't affect in any way the page mentioned in WPINTRO-4.
 
 The basic requirements are:
 
